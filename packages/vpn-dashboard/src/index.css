@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-ctp-base text-ctp-text;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-ctp-mantle;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-ctp-surface1 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ctp-surface2;
+  }
+
+  input, textarea, select {
+    @apply bg-ctp-surface0 text-ctp-text border border-ctp-surface1 rounded-md px-3 py-2 text-sm outline-none;
+    transition: border-color 0.15s;
+  }
+  input:focus, textarea:focus, select:focus {
+    @apply border-ctp-green;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "src",
+    "outDir": "dist",
+    "noEmit": true,
+    "paths": {
+      "@veil/p2p": ["../p2p/dist/index.d.ts"],
+      "@veil/sdk/ipc": ["../sdk/dist/ipc/VeilIPCClient.d.ts"],
+      "@veil/core": ["../core/dist/index.d.ts"]
+    }
+  },
+  "include": ["src", "tests"]
+}

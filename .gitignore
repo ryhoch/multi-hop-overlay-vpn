@@ -1,0 +1,19 @@
+# Environment — never commit
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Runtime state
+.veil/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
