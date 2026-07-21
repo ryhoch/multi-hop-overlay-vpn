@@ -17,3 +17,6 @@ build/
 *.log
 npm-debug.log*
 pnpm-debug.log*
+
+# Vite temp config artifacts
+*.timestamp-*.mjs
