@@ -1,13 +1,7 @@
-# pqc-overlay-vpn
+# multi-hop-overlay-vpn
 
 A relay node daemon and network dashboard for a WireGuard-based overlay VPN with
 multi-hop circuit routing and DHT-based peer discovery.
-
-> **Naming note:** this repo is named `pqc-overlay-vpn`, but as of this
-> extraction there is **no post-quantum cryptography implemented** — see
-> [Known Limitations](#known-limitations). The name reflects an intended
-> future direction, not current functionality. WireGuard handshakes use
-> WireGuard's standard Curve25519/ChaCha20-Poly1305 (Noise IK), not ML-KEM.
 
 ## What's here
 
@@ -63,12 +57,6 @@ from the monorepo this was extracted from.
 
 ## Known Limitations
 
-- **No post-quantum cryptography.** Despite the repo name, there is no
-  ML-KEM-768/ML-DSA-65 handshake, and no dependency on `@noble/post-quantum`
-  anywhere in this codebase. WireGuard's transport handshake is standard
-  Curve25519 Noise IK, and inter-hop circuit encryption is classical
-  AES-256-GCM/HKDF-SHA256. If PQC key exchange is a goal, it has not been
-  started in this repo.
 - **The ZK session-proof circuit does not work and is not wired into any
   code path.** A prototype `vpn_session.circom` circuit exists elsewhere in
   the monorepo this was extracted from (not included here). It has invalid
